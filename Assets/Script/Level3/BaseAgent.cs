@@ -44,7 +44,7 @@ public abstract class BaseAgent : MonoBehaviour
         // 2. DECISION MAKING
         Think();
 
-        // 3. APPLY STEERING FORCE (This was missing!)
+        // 3. APPLY STEERING FORCE
         Vector3 steeringForce = CalculateSteeringForce();
 
         if (steeringForce != Vector3.zero)
@@ -54,7 +54,7 @@ public abstract class BaseAgent : MonoBehaviour
         }
         else
         {
-            // Optional: If no force is applied, slowly brake to a stop to avoid sliding
+            // If no force is applied, slowly brake to a stop to avoid sliding
             agent.velocity = Vector3.Lerp(agent.velocity, Vector3.zero, Time.deltaTime * 5f);
         }
 
@@ -159,7 +159,7 @@ public abstract class BaseAgent : MonoBehaviour
 #if UNITY_EDITOR
     private void OnDrawGizmosSelected()
     {
-        Vector3 eyeOffset = Vector3.up * 1.5f; // Must match the offset in your CanSeePlayer() method
+        Vector3 eyeOffset = Vector3.up * 1.5f; 
         Vector3 myEyes = transform.position + eyeOffset;
 
         // 1. Draw the total view radius

@@ -20,7 +20,6 @@ public class HoundAgent : BaseAgent, INoiseListener
 
     private void Start() => currentAgentState = AIState.Idle;
 
-    // Call this from your noise/sound system.
     public void HearNoise(Vector3 noisePosition)
     {
         // A sleeping or searching hound reacts; a chasing one ignores distractions.

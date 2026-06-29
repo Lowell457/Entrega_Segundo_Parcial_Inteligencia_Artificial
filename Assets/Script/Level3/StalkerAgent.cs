@@ -15,7 +15,7 @@ public class StalkerAgent : BaseAgent
     public float visionHalfAngle = 35f;    // ~70° total FOV
     public float visionRange = 15f;
     public float eyeHeight = 1.5f;
-    public LayerMask obstacleMask;         // assign in Inspector (your wall layer)
+    public LayerMask obstacleMask;
 
     private float panicTimer = 0f;
     private float pathUpdateTimer = 0f;

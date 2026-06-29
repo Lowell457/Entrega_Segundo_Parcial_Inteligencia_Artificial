@@ -15,7 +15,6 @@ public static class NoiseManager
 
     private static readonly List<INoiseListener> listeners = new List<INoiseListener>();
 
-    // Statics survive Play sessions when Domain Reload is off — wipe on load to be safe.
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetStatics() => listeners.Clear();
 

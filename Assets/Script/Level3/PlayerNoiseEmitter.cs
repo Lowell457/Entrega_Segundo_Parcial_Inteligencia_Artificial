@@ -39,7 +39,7 @@ public class PlayerNoiseEmitter : MonoBehaviour
             return;
         }
 
-        // 0..1 across the walk->sprint band (InverseLerp clamps for you).
+        // 0..1 across the walk->sprint band.
         float t = Mathf.InverseLerp(walkSpeed, sprintSpeed, speed);
         float radius = Mathf.Lerp(walkNoiseRadius, runNoiseRadius, t);
         float interval = Mathf.Lerp(walkStepInterval, runStepInterval, t);

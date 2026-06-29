@@ -8,8 +8,6 @@ public class PlayerAiming : MonoBehaviour
     [Tooltip("Degrees/sec the player turns to face the cursor. Crank it high (or 0 = instant) so 'looking' feels responsive.")]
     [SerializeField] private float rotationSpeed = 1080f;
 
-    // The stalker can read this instead of transform.forward if you want
-    // detection to be instant while the mesh visually catches up.
     public Vector3 LookDirection { get; private set; }
 
     private void Awake()
